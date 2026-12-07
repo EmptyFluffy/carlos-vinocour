@@ -265,7 +265,7 @@ const LAYOUTS = {
       steps('The set-out in four steps', 'Each canvas is shown whole, with a box on the groups that do the step, and then those groups. Open either to zoom.', STAIR_STEPS),
       row([['stair/setout-plan', 'The set-out in plan at 14 ft: the two edges and the 24 tread lines.']], { max: 760, ink: true }),
     ],
-    credit: 'Architecture and interiors: Gensler New York. Renderings: Gensler. Built. The set-out definition rebuilt by Carlos Vinocour in 2026.',
+    credit: 'Architecture and interiors: Gensler. Renderings: Gensler. Built. The set-out definition rebuilt by Carlos Vinocour in 2026.',
   },
   tamarindo: {
     cls: 'muted',   // the thesis's analysis sheets were graded hot: less saturation and contrast, as in the C1 portfolio (not the renders, redone 2026-10-30)
@@ -318,46 +318,6 @@ const LAYOUTS = {
         ['bahias/house-9-vignette', 'The roof over a terrace'], ['bahias/house-11-front', 'House 11']], { cols: 4, dark: true, ratio: '1.6' }),
     ],
     credit: 'Architecture: Antoine Predock Architect. Architect of record: Garnier Arquitectos with MAZ. Photographs of Bahías 6: Alex Fradkin; other photographs and plans courtesy of Peninsula Papagayo; renderings: BINYAN, courtesy of Peninsula Papagayo, as published on ArchDaily (2021).',
-  },
-  nya: {
-    blocks: p => [
-      hero('nya/town-center', 'The town centre under its canopy.'),
-      side(closer(p), 'nya/bungalows', 'Houses in the forest.'),
-      row([['nya/semi-aerial', 'The lagoon and the town.'], ['nya/aerial', 'The whole development, from above.']]),
-    ],
-  },
-  mall: {
-    blocks: p => [
-      hero('mall/exterior', 'A facade of nickel-plated tubes, opened by LED-glass screens where the programme pushes out.'),
-      side({ h: 'A closer look', p: [p.body] }, 'mall/atrium', 'The atrium.'),
-      group('The skin: tubes, light and screens', 'The skin never reads the same twice: the nickel answers the sun and the viewer, and the screens set into it change with the programme.',
-        row([['mall/skin-screen', 'Where the programme pushes out, the tubes part around a screen.'], ['mall/skin-field', 'The field of tubes around the middle screen.'], ['mall/skin-tubes', 'Tube by tube, each catching the light at its own angle.']])),
-      sheet('Screen tests on the same frame', [['mall/test-white', 'White'], ['mall/test-pink', 'A pink wave'], ['mall/test-blue', 'A blue wave']], { cols: 3, dark: true }),
-      // the facade script, rebuilt in 2026 (tools/gh-build/mall.py): the original belongs to Gensler
-      group('The facade script, rebuilt', '', canvas('mall/gh-canvas', 'The facade script, rebuilt in 2026: a tube at every node of the facade, its depth from noise, a rise around each screen and no tubes inside it.', { label: 'Grasshopper: the tube field (rebuilt 2026)' })),
-      panel('mall/tubes-elevation', 'The tube field in elevation, 9,632 tubes around five screens.'),
-      row([['mall/tubes-facade', 'The facade, pinched in plan at the centre.'], ['mall/tubes-screen', 'The tubes rise around a screen.']], { ink: true }),
-      sheet('From geometry to documentation', [['mall/rhino-k', 'The connection in Rhino'], ['mall/connector', 'The glazed connector'], ['mall/glazing-2', 'The glazed roof'], ['mall/revit-family-k', 'As a Revit family']], { cols: 4 }),
-      sheet('Elevation and section', [['mall/elevation-1-k', 'Front elevation'], ['mall/section-long-k', 'Longitudinal section']], { cols: 2 }),
-      side({ p: [p.body2] }, 'mall/connection', 'Inside the connection.', { flip: true }),
-      sheet('The atrium ceiling as a screen', [['mall/ceiling-roses', 'One study'], ['mall/ceiling-ambient', 'Another']], { cols: 2, dark: true }),
-    ],
-    credit: 'Ideas competition: Gensler, 2018. Images: Gensler. The facade script rebuilt by Carlos Vinocour in 2026.',
-  },
-  mecca: {
-    blocks: p => [
-      hero('mecca/terrace', 'A hotel terrace facing the Haram at sunset.'),   // the opening image since 2026-11-01 (Carlos)
-      side({ h: 'A closer look', p: [p.body, p.body2] }, 'mecca/site-plan', 'Site plan, between the city and the Grand Mosque.'),
-      side({ h: 'Views as a design input.', p: ['One script scored every room by what it could see of the Haram; a second set the openings and balconies from that score, tower by tower.',
-        'The massing was worked out in ten steps, from the platform over the levels of the site to the towers set on the line to the Kaaba, each step checked against the view.'] }, 'mecca/orientation-k', 'The towers on the line to the Kaaba.', { ink: true, flip: true }),
-      sheet('Design generation', Array.from({ length: 10 }, (_, i) => [`mecca/gen-${String(i + 1).padStart(2, '0')}-k`, `Step ${String(i + 1).padStart(2, '0')}`]), { strip: true, cols: 5, numbers: false }),
-      row([['mecca/aerial', 'The scheme in the city at night.'], ['mecca/tower', 'The hotel and residential towers at dusk.']]),
-      // the view script, rebuilt in 2026 on simplified massing (tools/gh-build/jabal.py): the original belongs to Gensler
-      group('The view script, rebuilt', '', canvas('mecca/gh-canvas', 'The view script, rebuilt in 2026 on simplified massing: rays from 1,365 rooms to the Kaaba and the courtyard, a score for each room, then its opening and balcony.', { label: 'Grasshopper: views to the Haram (rebuilt 2026)' })),
-      // the cores (2017 portfolio, p. 19, its slate ground made white) beside the rays, both cut to one proportion (tools/jabal-src)
-      row([['mecca/cores', 'The cores, tower by tower.'], ['mecca/rays', 'Rays from each room to the Kaaba: gold where they get through, red where something is in the way.']], { ink: true }),
-    ],
-    credit: 'Invited competition: Gensler, 2016. The view script rebuilt by Carlos Vinocour in 2026, on simplified massing.',
   },
 };
 for (const [id, L] of Object.entries(LAYOUTS)) {

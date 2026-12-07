@@ -34,28 +34,6 @@
     5.34
    ]
   },
-  "mall": {
-   "source": "facade of tubes (rebuilt 2026)",
-   "what": "2,364 tubes shown of 9,456",
-   "year": "2018",
-   "file": false,
-   "size": [
-    95.04,
-    6.63,
-    26.0
-   ]
-  },
-  "mecca": {
-   "source": "views to the Haram (rebuilt 2026)",
-   "what": "1,365 rooms, a ray from every other one to the Kaaba",
-   "year": "2016",
-   "file": false,
-   "size": [
-    509.65,
-    227.93,
-    214.43
-   ]
-  },
   "predock": {
    "source": "House 12.3dm",
    "what": "house 12: the roof in 37 contours 20 cm apart over its floor plates",
@@ -76,17 +54,6 @@
     43.97,
     43.63,
     87.91
-   ]
-  },
-  "nya": {
-   "source": "1809120_ TOWN CENTER CV.3dm",
-   "what": "option B: the ribbed canopy along the spine",
-   "year": "2018",
-   "file": true,
-   "size": [
-    117.83,
-    305.09,
-    11.27
    ]
   },
   "tamarindo": {

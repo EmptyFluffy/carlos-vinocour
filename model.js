@@ -8,9 +8,6 @@
     ['predock', 'Bahías', '2021–2025', 'bahias/cluster-7-8-9'],
     ['museum', 'Military museum', '2018', 'museum/aerial'],
     ['stair', 'Capital Group', '2018', 'stair/perspective'],
-    ['mall', 'Mall of the Emirates', '2018', 'mall/exterior'],
-    ['mecca', 'Jabal Omar', '2016', 'mecca/terrace'],
-    ['nya', 'NYA', '2018', 'nya/town-center'],
     ['tamarindo', 'Tamarindo 2050', '2017', 'tamarindo/render'],
     ['shade', 'Pavilion', '2016', 'shade/dusk-card'],
     ['facades', 'Facade studies', '2023', 'hcp/facades-still'],
@@ -18,7 +15,7 @@
   ].map(([id, name, yr, cover]) => ({ id, name, yr, cover }));
   const MORE = [['papagayo-404', 'Papagayo 404', '2020', 'p404/1'], ['housing', 'Living system', '2017', 'housing/night'],
     ['la-perla', 'La Perla', '2021', 'la-perla/stack'], ['prizma', 'Prizma', '2026', 'prizma/mockup']];
-  const ALPHA = { mecca: 0.4, predock: 0.6, nya: 0.75, museum: 0.8, zha: 0.85 };
+  const ALPHA = { predock: 0.6, museum: 0.8, zha: 0.85 };
   const N = 6000, DWELL = 7000, MORPH = 1700, ISO = 0.6155, GEO = '/assets/geo/';
   const pad = (n) => String(n).padStart(2, '0');
 
@@ -51,13 +48,13 @@
       <p class="code mono">W</p>
       <h2 class="big">Selected work.</h2>
       <div class="cards">${[...ROWS.map((r) => [r.id, r.name, r.yr, r.cover]), ...MORE].map(cardHTML).join('')}</div>
-      <a class="more" href="/work">All 74 projects in the index <span aria-hidden="true">→</span></a>
+      <a class="more" href="/work">All 69 projects in the index <span aria-hidden="true">→</span></a>
     </section>
     <section class="sec" id="about">
       <p class="code mono">A1</p>
       <h2 class="big">Architect and computational designer in Costa Rica, ten years across design, documentation and construction.</h2>
       <div class="cols">
-        <p>I have worked on the architect-of-record team for houses by Zaha Hadid Architects and Antoine Predock at Peninsula Papagayo, on competitions and built work at Gensler New York, and as design lead in my own studio.</p>
+        <p>I have worked on the architect-of-record team for houses by Zaha Hadid Architects and Antoine Predock at Peninsula Papagayo, on competitions and built work at Gensler Latin America, and as design lead in my own studio.</p>
         <p>I lead coordination between design architects, consultants and site, and I write the Grasshopper and Dynamo tools that carry complex geometry into Revit and construction documents. <a href="/about">More, and the CV</a>.</p>
       </div>
     </section>

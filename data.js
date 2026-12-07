@@ -48,7 +48,7 @@ window.CV = {
    "years": "2016–2018",
    "role": "Architect",
    "company": "Gensler",
-   "place": "New York",
+   "place": "Latin America",
    "points": [
     "Concept designer on the Jabal Omar hotel (Mecca) and Mall of the Emirates (Dubai) competitions: Grasshopper scripts that set openings and balconies to the view of the Haram; facade geometry in Rhino and Grasshopper.",
     "Job captain for the Capital Group stair, New York (built): construction documents, the parametric set-out script, coordination with consultants and the fabricator.",
@@ -120,6 +120,14 @@ window.WORK_INDEX = [
   "page": "prizma"
  },
  {
+  "title": "Jologram",
+  "type": "software",
+  "with": "Own",
+  "place": "Web",
+  "year": "2026",
+  "page": ""
+ },
+ {
   "title": "A house in New Mexico",
   "type": "documentation",
   "with": "Antoine Predock Architect",
@@ -136,22 +144,6 @@ window.WORK_INDEX = [
   "page": ""
  },
  {
-  "title": "Ghoster, Milky and Enough",
-  "type": "software",
-  "with": "Own",
-  "place": "iOS",
-  "year": "2026",
-  "page": ""
- },
- {
-  "title": "HeyBricky",
-  "type": "software",
-  "with": "Own",
-  "place": "Web",
-  "year": "2026",
-  "page": ""
- },
- {
   "title": "Orchard House",
   "type": "documentation",
   "with": "Antoine Predock Architect",
@@ -164,14 +156,6 @@ window.WORK_INDEX = [
   "type": "course",
   "with": "Universidad Creativa",
   "place": "Costa Rica",
-  "year": "2026",
-  "page": ""
- },
- {
-  "title": "Shapeform",
-  "type": "software",
-  "with": "Own",
-  "place": "Web",
   "year": "2026",
   "page": ""
  },
@@ -536,28 +520,12 @@ window.WORK_INDEX = [
   "page": "stair"
  },
  {
-  "title": "Mall of the Emirates",
-  "type": "competition",
-  "with": "Gensler",
-  "place": "Dubai, UAE",
-  "year": "2018",
-  "page": "mall"
- },
- {
   "title": "Military museum",
   "type": "competition",
   "with": "Studio CAVA",
   "place": "La Maddalena, Italy",
   "year": "2018",
   "page": "museum"
- },
- {
-  "title": "NYA, a growing town",
-  "type": "master plan",
-  "with": "Gensler",
-  "place": "Liberia, Costa Rica",
-  "year": "2018",
-  "page": "nya"
  },
  {
   "title": "Citi Banamex interiors",
@@ -638,14 +606,6 @@ window.WORK_INDEX = [
   "place": "Hypothetical site",
   "year": "2016",
   "page": "shade"
- },
- {
-  "title": "Jabal Omar hotel",
-  "type": "competition",
-  "with": "Gensler",
-  "place": "Mecca, Saudi Arabia",
-  "year": "2016",
-  "page": "mecca"
  },
  {
   "title": "Plaza Tempo urban sculpture",

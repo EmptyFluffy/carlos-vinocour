@@ -17,21 +17,15 @@ Military museum
 03
 Capital Group
 04
-Mall of the Emirates
-05
-Jabal Omar
-06
-NYA
-07
 Tamarindo 2050
-08
+05
 Pavilion
-09
+06
 Facade studies
-10
+07
 Porous field
-11
-01 / 11
+08
+01 / 08
 
 DRAG TO ORBIT
 
@@ -45,12 +39,6 @@ Bahías
 Military museum
 2018
 Capital Group
-2018
-Mall of the Emirates
-2018
-Jabal Omar
-2016
-NYA
 2018
 Tamarindo 2050
 2017
@@ -68,13 +56,13 @@ La Perla
 2021
 Prizma
 2026
-All 74 projects in the index →︎
+All 69 projects in the index →︎
 
 A1
 
 Architect and computational designer in Costa Rica, ten years across design, documentation and construction.
 
-I have worked on the architect-of-record team for houses by Zaha Hadid Architects and Antoine Predock at Peninsula Papagayo, on competitions and built work at Gensler New York, and as design lead in my own studio.
+I have worked on the architect-of-record team for houses by Zaha Hadid Architects and Antoine Predock at Peninsula Papagayo, on competitions and built work at Gensler Latin America, and as design lead in my own studio.
 
 I lead coordination between design architects, consultants and site, and I write the Grasshopper and Dynamo tools that carry complex geometry into Revit and construction documents. More, and the CV.
 
@@ -105,12 +93,6 @@ Bahías
 2021–2025
 Capital Group
 2018
-Mall of the Emirates
-2018
-Jabal Omar
-2016
-NYA
-2018
 Living system
 2016–2017
 Tamarindo 2050
@@ -132,8 +114,6 @@ Rules, material, and emerging forms.
 Mohari Villas
 2021–2023
 Capital Group
-2018
-Mall of the Emirates
 2018
 Tamarindo 2050
 2017
@@ -169,14 +149,12 @@ THESIS, RESEARCH, COURSE
 SOFTWARE, EXPERIMENT
 
 TYPE	PROJECT	WITH	PLACE	YEAR	NO.
-SOFTWARE	Prizma	Own	heyprizma.com	2026	12
+SOFTWARE	Prizma	Own	heyprizma.com	2026	09
+SOFTWARE	Jologram	Own	Web	2026	
 DOCUMENTATION	A house in New Mexico	Antoine Predock Architect	New Mexico, USA	2026	
 DOCUMENTATION	Chicago House	Antoine Predock Architect	Placitas, USA	2026	
-SOFTWARE	Ghoster, Milky and Enough	Own	iOS	2026	
-SOFTWARE	HeyBricky	Own	Web	2026	
 DOCUMENTATION	Orchard House	Antoine Predock Architect	Corrales, USA	2026	
 COURSE	Python programming	Universidad Creativa	Costa Rica	2026	
-SOFTWARE	Shapeform	Own	Web	2026	
 SOFTWARE	cava.design: studio website and tools	Studio CAVA	cava.design	2026	
 DOCUMENTATION	Andaz Residences: signage and details	Antoine Predock Architect	Papagayo, Costa Rica	2025–2026	
 DOCUMENTATION	Mohari lot 548	Antoine Predock Architect	Papagayo, Costa Rica	2025–2026	
@@ -185,7 +163,7 @@ COURSE	Front-end and full-stack development	Various	Online	2023–2026
 DOCUMENTATION	Rail Trail Tumbleweed	Antoine Predock Architect	Albuquerque, USA	2025	
 DESIGN DEVELOPMENT	Negra Mixed Use	Studio CAVA	Playa Negra, Costa Rica	2022–2025	
 BUILT	Bahías	Antoine Predock Architect	Papagayo, Costa Rica	2021–2025	04
-EXPERIMENT	Porous field, a surface study	Own	Geometric study	2024	13
+EXPERIMENT	Porous field, a surface study	Own	Geometric study	2024	10
 BUILT	Hangars B	Studio CAVA	Huacas, Costa Rica	2024	
 DESIGN DEVELOPMENT	Tree House	Studio CAVA	Playa Grande, Costa Rica	2024	
 MASTER PLAN	A residential development, Mata Caña	Studio CAVA	Santa Cruz, Costa Rica	2023–2024	
@@ -194,7 +172,7 @@ DOCUMENTATION	A house in Playa Grande	Studio CAVA	Playa Grande, Costa Rica	2022�
 DESIGN DEVELOPMENT	Residential projects	Garnier Arquitectos	Costa Rica	2022–2024	
 COURSE	Short courses: UX, acoustics, earth	Various	Online	2021–2024	
 DESIGN DEVELOPMENT	Private residences	Studio CAVA	Guanacaste, Costa Rica	2020–2024	
-EXPERIMENT	Facade studies: one volume, four systems	Own	Geometric study	2023	14
+EXPERIMENT	Facade studies: one volume, four systems	Own	Geometric study	2023	11
 MASTER PLAN	Punta Sol master plan	Garnier Arquitectos	Costa Rica	2023	
 COURSE	Metaverse 2.0	Mariana Cabugueira Studios	Online	2022–2023	
 DESIGN DEVELOPMENT	Mohari: three Predock houses	Garnier Arquitectos	Papagayo, Costa Rica	2022–2023	
@@ -206,7 +184,7 @@ MASTER PLAN	Futuro Brillante emergency housing	Studio CAVA	Matapalo, Costa Rica	
 DESIGN DEVELOPMENT	Tragaluz Retreat	Studio CAVA	Playa Negra, Costa Rica	2022	
 COURSE	Creative UX/UI specialization	Universidad Veritas	Online	2021–2022	
 EXPERIMENT	Computational modelling commissions	Freelance		2020–2022	
-MASTER PLAN	La Perla master plan	Studio CAVA	Matapalo, Costa Rica	2021	11
+MASTER PLAN	La Perla master plan	Studio CAVA	Matapalo, Costa Rica	2021	08
 DESIGN DEVELOPMENT	A residence and pavilion	Studio CAVA	Guanacaste, Costa Rica	2021	
 DOCUMENTATION	Dawn Patrol Bakery	Studio CAVA	Tamarindo, Costa Rica	2021	
 BUILT	Kauhane House	Studio CAVA	Playa Grande, Costa Rica	2021	
@@ -222,9 +200,7 @@ BUILT	Papagayo 404	Studio CAVA	Papagayo, Costa Rica	2020	02
 MASTER PLAN	Tamarindo tourism destination plan	Costa Rica Tourism Board	Tamarindo, Costa Rica	2019–2020	
 DOCUMENTATION	Prefabricated hotel cabins	Private client	California, USA	2019	
 BUILT	Capital Group	Gensler	New York, USA	2018	05
-COMPETITION	Mall of the Emirates	Gensler	Dubai, UAE	2018	06
 COMPETITION	Military museum	Studio CAVA	La Maddalena, Italy	2018	03
-MASTER PLAN	NYA, a growing town	Gensler	Liberia, Costa Rica	2018	08
 INTERIORS	Citi Banamex interiors	Gensler	Mexico	2018	
 DESIGN DEVELOPMENT	Poder Judicial facade	Gensler	San José, Costa Rica	2018	
 MASTER PLAN	SunTrust campus and plaza	Gensler	Atlanta, USA	2018	
@@ -232,10 +208,9 @@ EXPERIMENT	Surf Simply canopy		Nosara, Costa Rica	2018
 EXPERIMENT	Surfboard model	Own		2018	
 DOCUMENTATION	KIPP Texas high school	Gensler	Texas, USA	2017–2018	
 COURSE	Rhino and Grasshopper teaching	Gensler, freelance	Costa Rica	2016–2018	
-THESIS	Tamarindo 2050	Universidad Veritas	Tamarindo, Costa Rica	2017	10
-COMPETITION	Shell House: a system for living	Holcim Awards	Site-independent	2016–2017	09
-RESEARCH	A shade: morphogenetic pavilion	Universidad Veritas	Hypothetical site	2016	15
-COMPETITION	Jabal Omar hotel	Gensler	Mecca, Saudi Arabia	2016	07
+THESIS	Tamarindo 2050	Universidad Veritas	Tamarindo, Costa Rica	2017	07
+COMPETITION	Shell House: a system for living	Holcim Awards	Site-independent	2016–2017	06
+RESEARCH	A shade: morphogenetic pavilion	Universidad Veritas	Hypothetical site	2016	12
 COMPETITION	Plaza Tempo urban sculpture		Costa Rica	2016	
 RESEARCH	San José 2050: Green within the Grid	OS Arquitectura	San José, Costa Rica	2016	
 DOCUMENTATION	A residence in Matapalo	Osarq	Matapalo, Costa Rica	2015–2016	
@@ -256,9 +231,9 @@ Architecture is my starting point.
 
 I’m Carlos, an architect and computational designer based in Costa Rica, with ten years across design, documentation and construction.
 
-I have worked on the architect-of-record team for houses by Zaha Hadid Architects and Antoine Predock at Peninsula Papagayo, on competitions and built work at Gensler New York, and as design lead in my own studio. I lead coordination between design architects, consultants and site, and I write the Grasshopper and Dynamo tools that carry complex geometry into Revit and construction documents.
+I have worked on the architect-of-record team for houses by Zaha Hadid Architects and Antoine Predock at Peninsula Papagayo, on competitions and built work at Gensler Latin America, and as design lead in my own studio. I lead coordination between design architects, consultants and site, and I write the Grasshopper and Dynamo tools that carry complex geometry into Revit and construction documents.
 
-Alongside architecture I build software: Prizma, a live model of an architecture practice, and PivotHop, a platform that reads live job postings.
+Alongside architecture I build software: Prizma, a live model of an architecture practice, and Jologram, a workspace for building interactive 3D product experiences.
 
 Experience
 
@@ -304,7 +279,7 @@ Managed public infrastructure and recreation areas in Tamarindo, coordinating de
 
 Architect, Gensler
 
-New York
+Latin America
 
 Concept designer on the Jabal Omar hotel (Mecca) and Mall of the Emirates (Dubai) competitions: Grasshopper scripts that set openings and balconies to the view of the Haram; facade geometry in Rhino and Grasshopper.
 Job captain for the Capital Group stair, New York (built): construction documents, the parametric set-out script, coordination with consultants and the fabricator.
@@ -615,7 +590,7 @@ URL: https://carlosvinocour.com/work/papagayo-404
 
 ←︎ SELECTED WORK
 
-W12
+W09
 
 BUILT2020 · RESIDENTIAL
 
@@ -838,7 +813,7 @@ An elliptical stair through three floors of a Capital Group office in New York, 
 PLACE
 New York City, USA
 CONTEXT
-Gensler New York · built, 2018
+Gensler · built, 2018
 CONTRIBUTION
 Job captain for the stair: its complete construction document set, the parametric script that set out the elliptical run, and coordination with the consultants and the fabricator through construction
 The stair from above.
@@ -931,204 +906,7 @@ zoom ↗︎
 Groups 06 and 07: the guard, then the set-out table.
 The set-out in plan at 14 ft: the two edges and the 24 tread lines.
 
-Architecture and interiors: Gensler New York. Renderings: Gensler. Built. The set-out definition rebuilt by Carlos Vinocour in 2026.
-
-NEXT IN THE COLLECTION
-Mall of the Emirates / a facade as a field
-→︎
-
----
-
-# Mall of the Emirates / a facade as a field · Carlos Vinocour
-
-URL: https://carlosvinocour.com/work/mall
-
-←︎ SELECTED WORK
-
-W05
-
-COMPETITION2018 · RETAIL
-
-Mall of the Emirates
-/ a facade as a field
-
-An ideas competition to give the Mall of the Emirates a new face: a field of nickel-plated tubes that shimmers as you move past it, opened by screens wherever the programme pushes out.
-
-PLACE
-Dubai, UAE
-CONTEXT
-Ideas competition · Gensler · 2018
-CONTRIBUTION
-Concept designer: the facade and its geometry in Rhino and Grasshopper, the sections and elevations, the glazed connection to the existing mall, the competition presentation
-A facade of nickel-plated tubes, opened by LED-glass screens where the programme pushes out.
-A closer look
-
-In plan the building pinches at the centre, so the sheen of the nickel changes with every viewpoint. The screens are LED glass: their colour and motion follow the media inside, the activity on each floor and the weather.
-
-The atrium.
-
-THE SKIN: TUBES, LIGHT AND SCREENS
-
-The skin never reads the same twice: the nickel answers the sun and the viewer, and the screens set into it change with the programme.
-
-Where the programme pushes out, the tubes part around a screen.
-The field of tubes around the middle screen.
-Tube by tube, each catching the light at its own angle.
-
-SCREEN TESTS ON THE SAME FRAME
-
-01
-White
-02
-A pink wave
-03
-A blue wave
-
-THE FACADE SCRIPT, REBUILT
-
-zoom ↗︎
-The facade script, rebuilt in 2026: a tube at every node of the facade, its depth from noise, a rise around each screen and no tubes inside it.
-The tube field in elevation, 9,632 tubes around five screens.
-The facade, pinched in plan at the centre.
-The tubes rise around a screen.
-
-FROM GEOMETRY TO DOCUMENTATION
-
-01
-The connection in Rhino
-02
-The glazed connector
-03
-The glazed roof
-04
-As a Revit family
-
-ELEVATION AND SECTION
-
-01
-Front elevation
-02
-Longitudinal section
-
-I developed the facade and its geometry in Rhino and Grasshopper, drew the sections and the elevations, and modelled the glazed connection to the existing mall.
-
-Inside the connection.
-
-THE ATRIUM CEILING AS A SCREEN
-
-01
-One study
-02
-Another
-
-Ideas competition: Gensler, 2018. Images: Gensler. The facade script rebuilt by Carlos Vinocour in 2026.
-
-NEXT IN THE COLLECTION
-Jabal Omar / a hotel facing the Haram
-→︎
-
----
-
-# Jabal Omar / a hotel facing the Haram · Carlos Vinocour
-
-URL: https://carlosvinocour.com/work/mecca
-
-←︎ SELECTED WORK
-
-W06
-
-COMPETITION2016 · HOSPITALITY
-
-Jabal Omar
-/ a hotel facing the Haram
-
-An invited competition for a Four Seasons hotel and two residential towers beside the Grand Mosque. Jabal Omar Development invited four firms, Foster + Partners among them.
-
-PLACE
-Mecca, Saudi Arabia
-CONTEXT
-Invited competition · Gensler · 2016
-CONTRIBUTION
-Concept designer: the Grasshopper scripts that measured the view from every room to the Haram and set each opening and balcony to it, the documentation and the competition presentations
-A hotel terrace facing the Haram at sunset.
-A closer look
-
-The scheme sits between the city and the Grand Mosque, on a site that steps down over several levels.
-
-I worked on the concept and wrote the Grasshopper scripts that tuned every opening and balcony to the view of the Haram, then documented the scheme and built the competition presentations.
-
-Site plan, between the city and the Grand Mosque.
-Views as a design input.
-
-One script scored every room by what it could see of the Haram; a second set the openings and balconies from that score, tower by tower.
-
-The massing was worked out in ten steps, from the platform over the levels of the site to the towers set on the line to the Kaaba, each step checked against the view.
-
-The towers on the line to the Kaaba.
-
-DESIGN GENERATION
-
-Step 01
-Step 02
-Step 03
-Step 04
-Step 05
-Step 06
-Step 07
-Step 08
-Step 09
-Step 10
-The scheme in the city at night.
-The hotel and residential towers at dusk.
-
-THE VIEW SCRIPT, REBUILT
-
-zoom ↗︎
-The view script, rebuilt in 2026 on simplified massing: rays from 1,365 rooms to the Kaaba and the courtyard, a score for each room, then its opening and balcony.
-The cores, tower by tower.
-Rays from each room to the Kaaba: gold where they get through, red where something is in the way.
-
-Invited competition: Gensler, 2016. The view script rebuilt by Carlos Vinocour in 2026, on simplified massing.
-
-NEXT IN THE COLLECTION
-NYA / a growing town
-→︎
-
----
-
-# NYA / a growing town · Carlos Vinocour
-
-URL: https://carlosvinocour.com/work/nya
-
-←︎ SELECTED WORK
-
-W07
-
-MASTER PLAN2018 · URBANISM
-
-NYA
-/ a growing town
-
-A mixed-use community considered as a phased and evolving urban landscape.
-
-PLACE
-Liberia, Costa Rica
-CONTEXT
-Mixed-use masterplan study
-CONTRIBUTION
-Geometry scripts and urban analysis in Grasshopper
-The town centre under its canopy.
-A closer look
-
-NYA brings together housing, services, retail and a town center. The proposal explores a tropical architectural language alongside a phased approach to development.
-
-The selected imagery moves between the masterplan, landscape and pedestrian scale. It records an interest in how an urban framework can accommodate change over time.
-
-Houses in the forest.
-The lagoon and the town.
-The whole development, from above.
-
-Mixed-use masterplan study, Liberia, Costa Rica.
+Architecture and interiors: Gensler. Renderings: Gensler. Built. The set-out definition rebuilt by Carlos Vinocour in 2026.
 
 NEXT IN THE COLLECTION
 Living system
@@ -1142,7 +920,7 @@ URL: https://carlosvinocour.com/work/housing
 
 ←︎ SELECTED WORK
 
-W13
+W10
 
 COMPETITION2016–2017 · HOUSING
 
@@ -1214,7 +992,7 @@ URL: https://carlosvinocour.com/work/tamarindo
 
 ←︎ SELECTED WORK
 
-W08
+W05
 
 THESIS2017 · TERRITORY
 
@@ -1304,7 +1082,7 @@ URL: https://carlosvinocour.com/work/la-perla
 
 ←︎ SELECTED WORK
 
-W14
+W11
 
 MASTER PLAN2021
 
@@ -1380,7 +1158,7 @@ URL: https://carlosvinocour.com/work/prizma
 
 ←︎ SELECTED WORK
 
-W15
+W12
 
 SOFTWARE2026
 
@@ -1430,7 +1208,7 @@ URL: https://carlosvinocour.com/work/surface
 
 ←︎ SELECTED WORK
 
-W11
+W08
 
 COMPUTATIONAL STUDY · RHINO / GRASSHOPPER
 
@@ -1504,7 +1282,7 @@ URL: https://carlosvinocour.com/work/facades
 
 ←︎ SELECTED WORK
 
-W10
+W07
 
 COMPUTATIONAL STUDY · RHINO / GRASSHOPPER
 
@@ -1705,7 +1483,7 @@ URL: https://carlosvinocour.com/work/shade
 
 ←︎ SELECTED WORK
 
-W09
+W06
 
 RESEARCH2016 · COMPUTATION
 
